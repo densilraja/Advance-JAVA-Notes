@@ -15,7 +15,7 @@
 			<property name="jakarta.persistence.jdbc.user"
 				value="root" />
 			<property name="jakarta.persistence.jdbc.password"
-				value="densil@raja" />
+				value="YOUR_DB_PASSWORD" />
 
 			<property name="hibernate.show_sql" value="true" />
 			<property name="hibernate.hbm2ddl.auto" value="update" />
